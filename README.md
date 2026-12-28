@@ -1,16 +1,70 @@
-# React + Vite
+# FileSure – CIN & LLPIN Checker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based application for validating and analysing Indian Corporate Identification Numbers (CIN) and Limited Liability Partnership Identification Numbers (LLPIN).
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**[Open FileSure Application](https://filesurecinchecker.vercel.app/)**
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Validate multiple CIN and LLPIN identifiers.
+- Identify valid and invalid identifier formats.
+- Decode CIN structure and company information.
+- Identify listing status, state, incorporation year and company classification.
+- Detect duplicate identifiers.
+- Search and filter analysis results.
+- Copy individual identification numbers.
+- Export analysis results as CSV.
+- Responsive user interface for desktop and mobile devices.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- GitHub
+- Vercel
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Akhilan-SS/Filesure_CIN_Checker.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd Filesure_CIN_Checker
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build the production application:
+
+```bash
+npm run build
+```
+
+## Validation Disclaimer
+
+FileSure performs structural validation and decoding of CIN and LLPIN identifiers. It does not currently verify company registration or active status through the live Ministry of Corporate Affairs database.
+
+## Project Links
+
+- **Live Application:** https://filesurecinchecker.vercel.app/
+- **GitHub Repository:** https://github.com/Akhilan-SS/Filesure_CIN_Checker
